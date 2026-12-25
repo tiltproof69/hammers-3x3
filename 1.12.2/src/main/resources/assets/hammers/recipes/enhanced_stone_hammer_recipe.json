@@ -1,0 +1,38 @@
+{
+  "group": "hammers",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:cobblestone"
+    },
+    "1": {
+      "item": "minecraft:cobblestone"
+    },
+    "2": {
+      "item": "minecraft:cobblestone"
+    },
+    "3": {
+      "item": "minecraft:cobblestone"
+    },
+    "4": {
+      "item": "minecraft:stone",
+      "data": 0
+    },
+    "5": {
+      "item": "minecraft:cobblestone"
+    },
+    "7": {
+      "type": "forge:ore_dict",
+      "ore": "es"
+    }
+  },
+  "result": {
+    "item": "hammers:enhanced_stone_hammer",
+    "count": 1
+  }
+}

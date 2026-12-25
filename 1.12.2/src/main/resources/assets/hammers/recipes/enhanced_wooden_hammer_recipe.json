@@ -1,0 +1,42 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "ABC",
+    "DEF",
+    " G "
+  ],
+  "key": {
+    "A": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "B": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "C": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "D": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "E": {
+      "type": "forge:ore_dict",
+      "ore": "logWood"
+    },
+    "F": {
+      "type": "forge:ore_dict",
+      "ore": "plankWood"
+    },
+    "G": {
+      "type": "forge:ore_dict",
+      "ore": "es"
+    }
+  },
+  "result": {
+    "item": "hammers:enhanced_wooden_hammer",
+    "count": 1
+  }
+}

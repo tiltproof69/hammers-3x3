@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    " c "
+  ],
+  "key": {
+    "a": "minecraft:copper_ingot",
+    "b": "minecraft:copper_block",
+    "c": "#forge:es"
+  },
+  "result": {
+    "id": "hammers:enhanced_copper_hammer",
+    "count": 1
+  }
+}

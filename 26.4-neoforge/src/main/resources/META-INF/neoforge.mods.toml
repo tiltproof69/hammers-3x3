@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+issueTrackerURL="https://github.com/tiltproof69/hammers-3x3/issues"
+[[mods]]
+modId="hammers"
+version="2.3"
+displayName="Hammers 3x3!"
+displayURL="https://www.curseforge.com/members/marvvinekk/projects"
+bannerFile="logo.png"
+iconFile="logo.png"
+credits="Dev & Artist: Marvvinekk"
+authors="Marvvinekk"
+description="Tiered mining hammers that break a 3x3 area in one swing, with an area preview and their own enchantments."
+
+[[dependencies.hammers]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.4.0.25-beta,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.hammers]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.4,26.5)"
+    ordering="AFTER"
+    side="BOTH"

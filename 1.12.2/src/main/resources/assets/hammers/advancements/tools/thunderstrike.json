@@ -1,0 +1,214 @@
+{
+  "parent": "hammers:tools/vein_crusher",
+  "display": {
+    "icon": {
+      "item": "hammers:golden_hammer"
+    },
+    "title": {
+      "translate": "advancements.hammers.thunderstrike.title"
+    },
+    "description": {
+      "translate": "advancements.hammers.thunderstrike.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_diamond_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:diamond_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_golden_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:golden_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_iron_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:iron_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_stone_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:stone_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_wooden_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:wooden_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_diamond_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:enhanced_diamond_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_golden_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:enhanced_golden_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_iron_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:enhanced_iron_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_stone_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:enhanced_stone_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_wooden_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:enhanced_wooden_hammer",
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_hammer",
+      "has_enhanced_diamond_hammer",
+      "has_enhanced_golden_hammer",
+      "has_enhanced_iron_hammer",
+      "has_enhanced_stone_hammer",
+      "has_enhanced_wooden_hammer",
+      "has_golden_hammer",
+      "has_iron_hammer",
+      "has_stone_hammer",
+      "has_wooden_hammer"
+    ]
+  ]
+}

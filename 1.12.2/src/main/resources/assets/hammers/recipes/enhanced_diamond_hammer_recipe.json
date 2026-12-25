@@ -1,0 +1,37 @@
+{
+  "group": "hammers",
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "item": "minecraft:diamond"
+    },
+    "1": {
+      "item": "minecraft:diamond"
+    },
+    "2": {
+      "item": "minecraft:diamond"
+    },
+    "3": {
+      "item": "minecraft:diamond"
+    },
+    "4": {
+      "item": "minecraft:diamond_block"
+    },
+    "5": {
+      "item": "minecraft:diamond"
+    },
+    "7": {
+      "type": "forge:ore_dict",
+      "ore": "es"
+    }
+  },
+  "result": {
+    "item": "hammers:enhanced_diamond_hammer",
+    "count": 1
+  }
+}

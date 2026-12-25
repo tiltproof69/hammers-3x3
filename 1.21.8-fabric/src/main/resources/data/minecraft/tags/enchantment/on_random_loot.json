@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "hammers:seismic_shift",
+    "hammers:tunneler",
+    "hammers:magnetism",
+    "hammers:molten_core",
+    "hammers:vein_crusher",
+    "hammers:thunderstrike",
+    "hammers:radiance"
+  ]
+}

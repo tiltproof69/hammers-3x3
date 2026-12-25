@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": [],
+  "base": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "addition": {
+    "item": "hammers:enhanced_diamond_hammer"
+  },
+  "result": {
+    "id": "hammers:enhanced_netherite_hammer"
+  }
+}

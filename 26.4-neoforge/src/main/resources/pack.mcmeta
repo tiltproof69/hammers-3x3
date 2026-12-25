@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "min_format": 101.1,
+    "max_format": 999,
+    "description": "Tiered mining hammers that break a 3x3 area in one swing, with an area preview and their own enchantments."
+  }
+}

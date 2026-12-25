@@ -1,0 +1,20 @@
+[
+  {
+    "modid": "hammers",
+    "name": "Hammers 3x3!",
+    "description": "Tiered mining hammers that break a 3x3 area in one swing, with an area preview and their own enchantments.",
+    "version": "2.3",
+    "credits": "Dev & Artist: Marvvinekk",
+    "logoFile": "assets/hammers/textures/hammerlogocurse.png",
+    "mcversion": "1.12.2",
+    "url": "https://www.curseforge.com/members/marvvinekk/projects",
+    "updateUrl": "",
+    "authorList": [
+      "Marvvinekk"
+    ],
+    "dependencies": [],
+    "dependants": [],
+    "requiredMods": [],
+    "useDependencyInformation": "true"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "double_axes:whirlwind",
+      "required": false
+    },
+    {
+      "id": "spades:quake",
+      "required": false
+    }
+  ]
+}

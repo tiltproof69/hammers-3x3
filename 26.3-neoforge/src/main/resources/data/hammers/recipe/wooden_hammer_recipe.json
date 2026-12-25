@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    " c "
+  ],
+  "key": {
+    "a": "#minecraft:planks",
+    "b": "#minecraft:wooden_slabs",
+    "c": "minecraft:stick"
+  },
+  "result": {
+    "id": "hammers:wooden_hammer",
+    "count": 1
+  }
+}

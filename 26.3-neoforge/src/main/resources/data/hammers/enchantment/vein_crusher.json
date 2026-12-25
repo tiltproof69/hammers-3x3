@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.hammers.vein_crusher"
+  },
+  "supported_items": "#marvvinekk:enchantable/vein_crusher",
+  "weight": 2,
+  "max_level": 1,
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 10
+  },
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 10
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "any"
+  ],
+  "exclusive_set": "#hammers:exclusive_set/vein_crusher"
+}

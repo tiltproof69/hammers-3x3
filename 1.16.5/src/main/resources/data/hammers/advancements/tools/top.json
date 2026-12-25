@@ -1,0 +1,35 @@
+{
+  "parent": "hammers:tools/enhanced",
+  "display": {
+    "icon": {
+      "item": "hammers:enhanced_netherite_hammer"
+    },
+    "title": {
+      "translate": "advancements.hammers.top.title"
+    },
+    "description": {
+      "translate": "advancements.hammers.top.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_enhanced_netherite_hammer": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "hammers:enhanced_netherite_hammer"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_enhanced_netherite_hammer"
+    ]
+  ]
+}

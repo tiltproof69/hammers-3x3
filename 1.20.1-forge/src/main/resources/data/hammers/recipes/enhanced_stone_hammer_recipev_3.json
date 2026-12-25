@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "012",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "0": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "1": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "2": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "3": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "4": {
+      "item": "minecraft:polished_deepslate"
+    },
+    "5": {
+      "tag": "minecraft:stone_tool_materials"
+    },
+    "7": {
+      "tag": "forge:es"
+    }
+  },
+  "result": {
+    "item": "hammers:enhanced_stone_hammer",
+    "count": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "hammers",
+  "version": "2.3",
+  "name": "Hammers 3x3!",
+  "description": "Tiered mining hammers that break a 3x3 area in one swing, with an area preview and their own enchantments.",
+  "authors": [
+    "Marvvinekk"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/members/marvvinekk/projects",
+    "issues": "https://github.com/tiltproof69/hammers-3x3/issues"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.marvvinekk.hammers.HammersMod"
+    ],
+    "client": [
+      "com.marvvinekk.hammers.HammersClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": ">=1.21.8 <1.21.9",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

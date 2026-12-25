@@ -13,6 +13,8 @@ body:
     attributes:
       label: Minecraft version
       options:
+        - "26.4.1"
+        - "26.4"
         - "26.3"
         - "26.2"
         - "26.1.2"
@@ -46,8 +48,8 @@ body:
     id: mod-version
     attributes:
       label: Hammers version
-      description: Shown in the mod list, or in the jar's name (for example 2.2)
-      placeholder: "2.2"
+      description: Shown in the mod list, or in the jar's name (for example 2.3)
+      placeholder: "2.3"
     validations:
       required: true
 

@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "hammers:wooden_hammer",
+    "hammers:stone_hammer",
+    "hammers:copper_hammer",
+    "hammers:golden_hammer",
+    "hammers:iron_hammer",
+    "hammers:diamond_hammer",
+    "hammers:netherite_hammer",
+    "hammers:enhanced_wooden_hammer",
+    "hammers:enhanced_stone_hammer",
+    "hammers:enhanced_copper_hammer",
+    "hammers:enhanced_golden_hammer",
+    "hammers:enhanced_iron_hammer",
+    "hammers:enhanced_diamond_hammer",
+    "hammers:enhanced_netherite_hammer"
+  ]
+}

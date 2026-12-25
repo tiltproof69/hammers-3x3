@@ -1,0 +1,58 @@
+{
+  "parent": "hammers:tools/vein_crusher",
+  "display": {
+    "icon": {
+      "item": "hammers:golden_hammer"
+    },
+    "title": {
+      "translate": "advancements.hammers.thunderstrike.title"
+    },
+    "description": {
+      "translate": "advancements.hammers.thunderstrike.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_tool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hammers:copper_hammer",
+              "hammers:diamond_hammer",
+              "hammers:golden_hammer",
+              "hammers:iron_hammer",
+              "hammers:netherite_hammer",
+              "hammers:stone_hammer",
+              "hammers:wooden_hammer",
+              "hammers:enhanced_copper_hammer",
+              "hammers:enhanced_diamond_hammer",
+              "hammers:enhanced_golden_hammer",
+              "hammers:enhanced_iron_hammer",
+              "hammers:enhanced_netherite_hammer",
+              "hammers:enhanced_stone_hammer",
+              "hammers:enhanced_wooden_hammer"
+            ],
+            "enchantments": [
+              {
+                "enchantment": "hammers:thunderstrike",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tool"
+    ]
+  ]
+}

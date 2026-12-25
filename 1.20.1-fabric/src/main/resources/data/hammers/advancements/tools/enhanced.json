@@ -1,0 +1,43 @@
+{
+  "parent": "hammers:tools/root",
+  "display": {
+    "icon": {
+      "item": "hammers:enhanced_iron_hammer"
+    },
+    "title": {
+      "translate": "advancements.hammers.enhanced.title"
+    },
+    "description": {
+      "translate": "advancements.hammers.enhanced.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_tool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "hammers:enhanced_copper_hammer",
+              "hammers:enhanced_diamond_hammer",
+              "hammers:enhanced_golden_hammer",
+              "hammers:enhanced_iron_hammer",
+              "hammers:enhanced_netherite_hammer",
+              "hammers:enhanced_stone_hammer",
+              "hammers:enhanced_wooden_hammer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tool"
+    ]
+  ]
+}
